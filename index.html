@@ -7,8 +7,8 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="DOES">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%234f46e5'/%3E%3Ctext x='50' y='66' font-family='Arial,sans-serif' font-size='44' font-weight='bold' text-anchor='middle' fill='white'%3ED%3C/text%3E%3C/svg%3E">
-    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%234f46e5'/%3E%3Ctext x='50' y='66' font-family='Arial,sans-serif' font-size='44' font-weight='bold' text-anchor='middle' fill='white'%3ED%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220'%3E%3Crect x='28' y='88' width='62' height='104' rx='22' fill='%23f5d756'/%3E%3Crect x='74' y='58' width='64' height='134' rx='22' fill='%23169cf4'/%3E%3Crect x='124' y='28' width='68' height='164' rx='24' fill='%231c4ec2'/%3E%3Cpolyline points='44,158 84,104 134,142 178,78' fill='none' stroke='%23ffffff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='153,78 178,78 178,103' fill='none' stroke='%23ffffff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220'%3E%3Crect x='28' y='88' width='62' height='104' rx='22' fill='%23f5d756'/%3E%3Crect x='74' y='58' width='64' height='134' rx='22' fill='%23169cf4'/%3E%3Crect x='124' y='28' width='68' height='164' rx='24' fill='%231c4ec2'/%3E%3Cpolyline points='44,158 84,104 134,142 178,78' fill='none' stroke='%23ffffff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='153,78 178,78 178,103' fill='none' stroke='%23ffffff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
     <title>DOES — Sistema Integral de Gestión</title>
 
     <!-- Fuente Inter -->
@@ -72,13 +72,32 @@
 <body class="h-full bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased overflow-x-hidden selection:bg-indigo-500 selection:text-white">
 
     <!-- =================================================================== -->
+    <!-- LOGO VECTORIAL DOES (SIN FONDO) -->
+    <!-- =================================================================== -->
+    <svg class="hidden" aria-hidden="true">
+        <defs>
+            <symbol id="does-logo" viewBox="0 0 220 220">
+                <!-- Barra 1: amarilla -->
+                <rect x="28" y="88" width="62" height="104" rx="22" fill="#f5d756"/>
+                <!-- Barra 2: celeste -->
+                <rect x="74" y="58" width="64" height="134" rx="22" fill="#169cf4"/>
+                <!-- Barra 3: azul profundo -->
+                <rect x="124" y="28" width="68" height="164" rx="24" fill="#1c4ec2"/>
+                <!-- Flecha ascendente blanca -->
+                <polyline points="44,158 84,104 134,142 178,78" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+                <polyline points="153,78 178,78 178,103" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- =================================================================== -->
     <!-- PANTALLA DE CARGA INICIAL -->
     <!-- =================================================================== -->
     <div id="loading-screen" class="fixed inset-0 z-[70] flex flex-col items-center justify-center bg-slate-50 dark:bg-slate-950 transition-opacity duration-300">
-        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-extrabold text-2xl shadow-lg shadow-indigo-500/30 animate-pulse">
-            D
-        </div>
-        <p class="mt-4 text-sm font-semibold text-slate-600 dark:text-slate-400">Cargando DOES...</p>
+        <svg class="w-40 h-32 animate-bounce" role="img" aria-label="DOES">
+            <use href="#does-logo"></use>
+        </svg>
+        <p class="mt-3 text-sm font-semibold text-slate-600 dark:text-slate-400">Cargando DOES...</p>
     </div>
 
     <!-- =================================================================== -->
@@ -95,16 +114,11 @@
                         <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
                     </button>
 
-                    <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-extrabold text-2xl shadow-lg shadow-indigo-500/30">
-                        D
-                    </div>
-                    <h1 class="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">DOES</h1>
+                    <svg class="w-40 h-32 mx-auto" role="img" aria-label="DOES">
+                        <use href="#does-logo"></use>
+                    </svg>
+                    <h1 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">DOES</h1>
                     <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Sistema Integral de Gestión de Negocios</p>
-
-                    <div id="auth-cloud-badge" class="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-400 border border-emerald-200/70 dark:border-emerald-800/60">
-                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                        Conectado a Firebase Nube
-                    </div>
                 </div>
 
                 <!-- Tabs Login / Registro -->
@@ -129,7 +143,12 @@
                         <input id="login-email" type="email" required placeholder="tu@correo.com" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
                     </div>
                     <div>
-                        <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">Contraseña</label>
+                        <div class="flex items-center justify-between mb-1.5">
+                            <label class="block text-xs font-semibold text-slate-700 dark:text-slate-300">Contraseña</label>
+                            <button type="button" onclick="openForgotPasswordModal()" class="text-[11px] font-bold text-indigo-600 dark:text-indigo-400 hover:underline">
+                                ¿Olvidaste tu contraseña?
+                            </button>
+                        </div>
                         <div class="relative">
                             <input id="login-password" type="password" required placeholder="••••••••" class="w-full px-4 py-3 pr-11 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
                             <button type="button" onclick="togglePass('login-password')" class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">
@@ -170,7 +189,7 @@
                         </div>
                     </div>
                     <button id="btn-reg-submit" type="submit" class="w-full py-3.5 rounded-2xl bg-indigo-600 hover:bg-indigo-700 active:scale-[0.99] text-white font-bold text-sm shadow-lg shadow-indigo-500/25 transition-all">
-                        Crear Cuenta Gratis
+                        Crear Cuenta
                     </button>
                     <p class="text-center text-xs text-slate-500 dark:text-slate-400 pt-1">
                         ¿Ya tienes una cuenta?
@@ -193,6 +212,90 @@
     </div>
 
     <!-- =================================================================== -->
+    <!-- PANTALLA DE PAGO ÚNICO (SUSCRIPCIÓN S/ 5.00 YAPE / PLIN) -->
+    <!-- =================================================================== -->
+    <div id="paywall-screen" class="hidden fixed inset-0 z-50 overflow-y-auto bg-gradient-to-br from-slate-100 via-indigo-50/40 to-slate-100 dark:from-slate-950 dark:via-indigo-950/20 dark:to-slate-950">
+        <div class="min-h-full flex items-center justify-center p-4 py-8">
+            <div class="w-full max-w-md bg-white dark:bg-slate-900 rounded-3xl shadow-2xl shadow-slate-200/70 dark:shadow-black/50 border border-slate-200/80 dark:border-slate-800 overflow-hidden">
+                <!-- Cabecera -->
+                <div class="px-6 pt-7 pb-5 text-center relative bg-gradient-to-b from-indigo-600/5 to-transparent dark:from-indigo-500/10">
+                    <svg class="w-40 h-32 mx-auto" role="img" aria-label="DOES">
+                        <use href="#does-logo"></use>
+                    </svg>
+                    <span class="inline-flex items-center gap-1.5 mt-2 px-3 py-1 rounded-full text-[11px] font-bold bg-amber-100 dark:bg-amber-950/70 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60">
+                        <i data-lucide="crown" class="w-3.5 h-3.5"></i>
+                        Acceso de por vida · Pago único
+                    </span>
+                    <h2 class="mt-2.5 text-xl font-extrabold text-slate-900 dark:text-white">Activa tu cuenta DOES</h2>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                        Un solo pago para usar todo el sistema sin mensualidades
+                    </p>
+                </div>
+
+                <div class="px-6 pb-6 space-y-4">
+                    <!-- Precio -->
+                    <div class="p-4 rounded-2xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-100 dark:border-indigo-900/60 text-center">
+                        <p class="text-[11px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Pago único de activación</p>
+                        <p class="text-4xl font-extrabold text-slate-900 dark:text-white mt-1">S/ 5.00</p>
+                        <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Sin cobros recurrentes · Acceso ilimitado</p>
+                    </div>
+
+                    <!-- Beneficios -->
+                    <div class="space-y-2 text-xs text-slate-600 dark:text-slate-300">
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                            <span>Punto de venta, tickets por WhatsApp e inventario ilimitado</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                            <span>Control de clientes, fiados, gastos y reportes en tiempo real</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                            <span>Respaldo seguro en la nube desde cualquier celular o PC</span>
+                        </div>
+                    </div>
+
+                    <!-- Datos Yape / Plin -->
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700 space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-extrabold text-slate-800 dark:text-slate-100 flex items-center gap-1.5">
+                                <span class="px-2 py-0.5 rounded-md bg-purple-600 text-white text-[10px]">YAPE</span>
+                                <span class="px-2 py-0.5 rounded-md bg-cyan-500 text-white text-[10px]">PLIN</span>
+                            </span>
+                            <button type="button" onclick="copyPaymentPhone()" class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-[11px] font-bold text-indigo-600 dark:text-indigo-300 hover:bg-indigo-50 flex items-center gap-1">
+                                <i data-lucide="copy" class="w-3 h-3"></i> Copiar
+                            </button>
+                        </div>
+                        <p class="text-2xl font-extrabold tracking-wider text-slate-900 dark:text-white text-center py-1">958 083 733</p>
+                        <div class="text-[11px] text-slate-500 dark:text-slate-400 border-t border-slate-200/70 dark:border-slate-700 pt-2 flex flex-col gap-0.5">
+                            <span>Cuenta a activar: <b id="paywall-user-email" class="text-slate-700 dark:text-slate-200">-</b></span>
+                            <span>Negocio: <b id="paywall-user-business" class="text-slate-700 dark:text-slate-200">-</b></span>
+                        </div>
+                    </div>
+
+                    <!-- Botones de acción -->
+                    <div class="space-y-2.5 pt-1">
+                        <button type="button" onclick="sendPaymentProofWhatsApp()" class="w-full py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 active:scale-[0.99] text-white font-bold text-sm shadow-lg shadow-emerald-500/25 flex items-center justify-center gap-2 transition-all">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Enviar comprobante por WhatsApp</span>
+                        </button>
+
+                        <button id="btn-check-access" type="button" onclick="checkSubscriptionAccess()" class="w-full py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs flex items-center justify-center gap-2 transition-all">
+                            <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+                            <span>Ya pagué, verificar acceso</span>
+                        </button>
+
+                        <button type="button" onclick="handleLogout()" class="w-full py-2.5 rounded-xl text-slate-500 dark:text-slate-400 hover:text-rose-600 text-xs font-semibold transition-colors">
+                            Cerrar sesión
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
     <!-- CONTENEDOR PRINCIPAL DE LA APLICACIÓN -->
     <!-- =================================================================== -->
     <div id="app-shell" class="hidden h-screen w-full flex overflow-hidden">
@@ -200,10 +303,10 @@
         <!-- SIDEBAR DESKTOP -->
         <aside class="hidden lg:flex lg:flex-col w-64 shrink-0 bg-white dark:bg-slate-900 border-r border-slate-200/80 dark:border-slate-800 h-full">
             <!-- Logo / Negocio -->
-            <div class="p-5 flex items-center gap-3 border-b border-slate-100 dark:border-slate-800">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-extrabold text-lg shadow-md shadow-indigo-500/20 shrink-0">
-                    D
-                </div>
+            <div class="p-4 flex items-center gap-3 border-b border-slate-100 dark:border-slate-800">
+                <svg class="w-20 h-16 shrink-0" role="img" aria-label="DOES">
+                    <use href="#does-logo"></use>
+                </svg>
                 <div class="min-w-0">
                     <p id="sidebar-business-name" class="font-extrabold text-sm text-slate-900 dark:text-white truncate">DOES</p>
                     <p class="text-[11px] font-medium text-slate-400 truncate">Gestión Empresarial</p>
@@ -279,9 +382,9 @@
             <!-- HEADER SUPERIOR -->
             <header class="h-16 shrink-0 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800 px-4 lg:px-6 flex items-center justify-between gap-3 z-20">
                 <div class="flex items-center gap-3 min-w-0">
-                    <div class="lg:hidden w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-extrabold text-sm shadow-md shadow-indigo-500/20 shrink-0">
-                        D
-                    </div>
+                    <svg class="lg:hidden w-16 h-12 shrink-0" role="img" aria-label="DOES">
+                        <use href="#does-logo"></use>
+                    </svg>
                     <div class="min-w-0">
                         <h2 id="page-title" class="text-base lg:text-lg font-extrabold text-slate-900 dark:text-white truncate">Panel Principal</h2>
                         <p id="page-subtitle" class="text-[11px] text-slate-500 dark:text-slate-400 truncate hidden sm:block">Resumen en tiempo real de tu negocio</p>
@@ -422,6 +525,9 @@
         // 1. CONFIGURACIÓN DE FIREBASE Y ADMINISTRADOR
         // ===================================================================
         const ADMIN_EMAIL = "thenewstation471@gmail.com";
+        const SUBSCRIPTION_PRICE = "S/ 5.00";
+        const PAYMENT_PHONE = "958083733";
+        const WHATSAPP_NUMBER = "51958083733";
 
         const FIREBASE_CONFIG = {
             apiKey: "AIzaSyD3oz4h0DM7IwCzU7CuFZEfU9fOnn1e4Eo",
@@ -636,8 +742,80 @@
         function showAuthScreen() {
             currentUser = null;
             document.getElementById('app-shell').classList.add('hidden');
+            document.getElementById('paywall-screen').classList.add('hidden');
             document.getElementById('auth-screen').classList.remove('hidden');
             if (typeof lucide !== 'undefined') lucide.createIcons();
+        }
+
+        function showPaywallScreen() {
+            document.getElementById('auth-screen').classList.add('hidden');
+            document.getElementById('app-shell').classList.add('hidden');
+            const emailEl = document.getElementById('paywall-user-email');
+            const bizEl = document.getElementById('paywall-user-business');
+            if (emailEl) emailEl.textContent = currentUser?.email || '-';
+            if (bizEl) bizEl.textContent = state?.settings?.businessName || 'Mi Negocio';
+            document.getElementById('paywall-screen').classList.remove('hidden');
+            if (typeof lucide !== 'undefined') lucide.createIcons();
+        }
+
+        function copyPaymentPhone() {
+            try {
+                const ta = document.createElement('textarea');
+                ta.value = PAYMENT_PHONE;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+                showToast('Número 958 083 733 copiado', 'success');
+            } catch {
+                showToast('Número: 958 083 733', 'info');
+            }
+        }
+
+        function sendPaymentProofWhatsApp() {
+            const msg = encodeURIComponent(
+                `Hola, acabo de realizar el pago único de ${SUBSCRIPTION_PRICE} por Yape/Plin para activar mi cuenta en *DOES*.\n\n` +
+                `👤 Nombre: ${currentUser?.name || '-'}\n` +
+                `🏪 Negocio: ${state?.settings?.businessName || 'Mi Negocio'}\n` +
+                `📧 Correo: ${currentUser?.email || '-'}\n\n` +
+                `Adjunto mi comprobante de pago:`
+            );
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, '_blank');
+        }
+
+        async function checkSubscriptionAccess() {
+            if (!currentUser) return;
+            const btn = document.getElementById('btn-check-access');
+            if (btn) {
+                btn.disabled = true;
+                btn.innerHTML = '<span>Verificando...</span>';
+            }
+            try {
+                if (useCloud && fbDb) {
+                    const doc = await fbDb.collection('users').doc(currentUser.uid).get();
+                    const paid = doc.exists && doc.data()?.subscription?.paid === true;
+                    if (paid || currentUser.isAdmin) {
+                        currentUser.hasAccess = true;
+                        document.getElementById('paywall-screen').classList.add('hidden');
+                        document.getElementById('app-shell').classList.remove('hidden');
+                        navigate('dashboard');
+                        showToast('¡Acceso activado! Bienvenido a DOES', 'success');
+                        return;
+                    }
+                }
+                showToast('Tu pago aún está pendiente de verificación. Si ya enviaste tu captura, espera un momento.', 'warning');
+            } catch (e) {
+                console.error('Error verificando acceso:', e);
+                showToast('No se pudo verificar en este momento. Intenta de nuevo.', 'error');
+            } finally {
+                if (btn) {
+                    btn.disabled = false;
+                    btn.innerHTML = '<i data-lucide="refresh-cw" class="w-4 h-4"></i><span>Ya pagué, verificar acceso</span>';
+                    if (typeof lucide !== 'undefined') lucide.createIcons();
+                }
+            }
         }
 
         function switchAuthMode(mode) {
@@ -724,12 +902,20 @@
                     const cred = await fbAuth.createUserWithEmailAndPassword(email, password);
                     await cred.user.updateProfile({ displayName: name });
                     const initial = createEmptyState(business);
+                    const isAdminAccount = email === ADMIN_EMAIL.toLowerCase();
                     await fbDb.collection('users').doc(cred.user.uid).set({
                         profile: {
                             name,
                             email,
                             businessName: business,
                             createdAt: new Date().toISOString()
+                        },
+                        subscription: {
+                            paid: isAdminAccount,
+                            plan: 'lifetime',
+                            amount: 5,
+                            currency: 'PEN',
+                            activatedAt: isAdminAccount ? new Date().toISOString() : null
                         },
                         data: initial,
                         updatedAt: new Date().toISOString()
@@ -754,7 +940,7 @@
                 showAuthError(msg);
             } finally {
                 btn.disabled = false;
-                btn.textContent = 'Crear Cuenta Gratis';
+                btn.textContent = 'Crear Cuenta';
             }
         }
 
@@ -771,191 +957,269 @@
             }, 'Cerrar Sesión', true);
         }
 
-        async function onAuthenticated(userUid, email, name) {
-            const isAdmin = (email || '').toLowerCase() === ADMIN_EMAIL.toLowerCase();
-            currentUser = { uid: userUid, email, name: name || 'Usuario', isAdmin };
-
-            // Cargar datos desde Firestore o localStorage
-            state = await loadUserState(userUid, email, name);
-
-            // Actualizar interfaz de usuario
-            updateUserUI();
-            document.getElementById('auth-screen').classList.add('hidden');
-            document.getElementById('app-shell').classList.remove('hidden');
-
-            navigate('dashboard');
+        function openForgotPasswordModal() {
+            const prefill = document.getElementById('login-email')?.value.trim() || '';
+            openModal(`
+                <form onsubmit="handlePasswordReset(event)" class="p-6 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-base font-extrabold text-slate-900 dark:text-white">Recuperar Contraseña</h3>
+                        <button type="button" onclick="closeModal()" class="p-1 text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+                    </div>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">
+                        Ingresa el correo con el que te registraste. Te enviaremos un enlace para que puedas crear una nueva contraseña.
+                    </p>
+                    <div>
+                        <label class="block text-xs font-semibold mb-1.5">Correo electrónico</label>
+                        <input id="reset-email" type="email" required value="${esc(prefill)}" placeholder="tu@correo.com" class="w-full px-4 py-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    </div>
+                    <button id="btn-reset-submit" type="submit" class="w-full py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold shadow-md shadow-indigo-500/20 transition-all">
+                        Enviar enlace de recuperación
+                    </button>
+                </form>
+            `, 'max-w-sm');
         }
 
-        async function loadUserState(userUid, email, name) {
-            const localKey = `does_data_${userUid}`;
-            if (useCloud && fbDb) {
-                try {
-                    const doc = await fbDb.collection('users').doc(userUid).get();
-                    if (doc.exists && doc.data().data) {
-                        const cloudData = doc.data().data;
-                        const merged = normalizeState(cloudData);
-                        localStorage.setItem(localKey, JSON.stringify(merged));
-                        updateSyncBadge('Nube sincronizada', true);
-                        return merged;
-                    } else {
-                        const fresh = createEmptyState('DOES');
-                        await fbDb.collection('users').doc(userUid).set({
-                            profile: { name, email, businessName: 'DOES', createdAt: new Date().toISOString() },
-                            data: fresh,
-                            updatedAt: new Date().toISOString()
-                        });
-                        updateSyncBadge('Nube sincronizada', true);
-                        return fresh;
-                    }
-                } catch (e) {
-                    console.error('Error leyendo Firestore:', e);
-                    updateSyncBadge('Modo sin conexión', false);
-                }
-            } else {
-                updateSyncBadge('Modo Local', false);
+        async function handlePasswordReset(e) {
+            e.preventDefault();
+            const email = document.getElementById('reset-email').value.trim().toLowerCase();
+            const btn = document.getElementById('btn-reset-submit');
+            if (!email) return;
+
+            if (!useCloud || !fbAuth) {
+                showToast('La recuperación por correo requiere conexión a Firebase Nube', 'warning');
+                return;
             }
+
+            btn.disabled = true;
+            btn.textContent = 'Enviando...';
             try {
-                const raw = localStorage.getItem(localKey);
-                if (raw) return normalizeState(JSON.parse(raw));
-            } catch {}
-            return createEmptyState('DOES');
+                await fbAuth.sendPasswordResetEmail(email);
+                closeModal();
+                showToast('Enlace enviado. Revisa tu correo (también en Spam).', 'success');
+            } catch (err) {
+                let msg = 'No se pudo enviar el correo de recuperación.';
+                if (err.code === 'auth/user-not-found') msg = 'No existe una cuenta registrada con ese correo.';
+                else if (err.code === 'auth/invalid-email') msg = 'El correo electrónico no es válido.';
+                else if (err.code === 'auth/too-many-requests') msg = 'Demasiados intentos. Intenta de nuevo en unos minutos.';
+                showToast(msg, 'error');
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Enviar enlace de recuperación';
+            }
+        }
+
+        function adminSendPasswordReset(email) {
+            if (!email) {
+                showToast('Este usuario no tiene un correo registrado', 'warning');
+                return;
+            }
+            confirmDialog(
+                'Restablecer contraseña',
+                `¿Enviar un correo de recuperación de contraseña a ${email}?`,
+                async () => {
+                    if (!useCloud || !fbAuth) {
+                        showToast('Requiere conexión a Firebase Nube', 'warning');
+                        return;
+                    }
+                    try {
+                        await fbAuth.sendPasswordResetEmail(email);
+                        showToast(`Enlace de recuperación enviado a ${email}`, 'success');
+                    } catch (err) {
+                        showToast('No se pudo enviar el enlace de recuperación', 'error');
+                    }
+                },
+                'Enviar enlace',
+                false
+            );
         }
 
         function normalizeState(raw) {
-            const base = createEmptyState(raw?.settings?.businessName || 'DOES');
+            const base = createEmptyState('DOES');
+            if (!raw || typeof raw !== 'object') return base;
             return {
-                settings: { ...base.settings, ...(raw?.settings || {}) },
-                products: Array.isArray(raw?.products) ? raw.products : [],
-                sales: Array.isArray(raw?.sales) ? raw.sales : [],
-                expenses: Array.isArray(raw?.expenses) ? raw.expenses : [],
-                customers: Array.isArray(raw?.customers) ? raw.customers : [],
-                suppliers: Array.isArray(raw?.suppliers) ? raw.suppliers : []
+                settings: { ...base.settings, ...(raw.settings || {}) },
+                products: Array.isArray(raw.products) ? raw.products : [],
+                sales: Array.isArray(raw.sales) ? raw.sales : [],
+                expenses: Array.isArray(raw.expenses) ? raw.expenses : [],
+                customers: Array.isArray(raw.customers) ? raw.customers : [],
+                suppliers: Array.isArray(raw.suppliers) ? raw.suppliers : []
             };
         }
 
-        function saveState() {
-            if (!currentUser) return;
-            const localKey = `does_data_${currentUser.uid}`;
-            try {
-                localStorage.setItem(localKey, JSON.stringify(state));
-            } catch (e) {
-                console.error('Error guardando local:', e);
-            }
+        async function onAuthenticated(uidVal, email, name) {
+            const cleanEmail = (email || '').toLowerCase();
+            currentUser = {
+                uid: uidVal,
+                email: cleanEmail,
+                name: name || cleanEmail.split('@')[0] || 'Usuario',
+                isAdmin: cleanEmail === ADMIN_EMAIL.toLowerCase(),
+                hasAccess: cleanEmail === ADMIN_EMAIL.toLowerCase()
+            };
 
-            if (useCloud && fbDb) {
-                updateSyncBadge('Guardando...', true);
-                clearTimeout(saveTimer);
-                saveTimer = setTimeout(async () => {
-                    try {
-                        await fbDb.collection('users').doc(currentUser.uid).set({
+            try {
+                if (useCloud && fbDb) {
+                    const docRef = fbDb.collection('users').doc(uidVal);
+                    const doc = await docRef.get();
+                    if (doc.exists && doc.data()?.data) {
+                        state = normalizeState(doc.data().data);
+                        if (doc.data().profile?.name) currentUser.name = doc.data().profile.name;
+                        if (doc.data().subscription?.paid === true) currentUser.hasAccess = true;
+                    } else {
+                        state = createEmptyState('DOES');
+                        await docRef.set({
                             profile: {
                                 name: currentUser.name,
                                 email: currentUser.email,
-                                businessName: state.settings.businessName || 'DOES'
+                                businessName: state.settings.businessName,
+                                createdAt: new Date().toISOString()
+                            },
+                            subscription: {
+                                paid: currentUser.isAdmin,
+                                plan: 'lifetime',
+                                amount: 5,
+                                currency: 'PEN',
+                                activatedAt: currentUser.isAdmin ? new Date().toISOString() : null
                             },
                             data: state,
                             updatedAt: new Date().toISOString()
                         }, { merge: true });
-                        updateSyncBadge('Nube sincronizada', true);
-                    } catch (e) {
-                        console.error('Error guardando en Firestore:', e);
-                        updateSyncBadge('Error de nube', false);
                     }
-                }, 400);
+                } else {
+                    const raw = localStorage.getItem(`does_data_${uidVal}`);
+                    state = raw ? normalizeState(JSON.parse(raw)) : createEmptyState('DOES');
+                    currentUser.hasAccess = true;
+                }
+            } catch (e) {
+                console.error('Error cargando datos del usuario:', e);
+                const cached = localStorage.getItem(`does_data_${uidVal}`);
+                state = cached ? normalizeState(JSON.parse(cached)) : createEmptyState('DOES');
+                showToast('Cargado desde caché local', 'warning');
             }
+
+            updateUserUI();
+            if (!currentUser.hasAccess) {
+                showPaywallScreen();
+                return;
+            }
+            document.getElementById('paywall-screen').classList.add('hidden');
+            document.getElementById('auth-screen').classList.add('hidden');
+            document.getElementById('app-shell').classList.remove('hidden');
+            navigate('dashboard');
         }
 
-        function updateSyncBadge(text, ok) {
-            const pill = document.getElementById('sync-status-pill');
-            const label = document.getElementById('sync-status-text');
-            if (!pill || !label) return;
-            label.textContent = text;
-            const dot = pill.querySelector('span');
-            if (ok) {
-                pill.className = 'hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-400 border border-emerald-200/70 dark:border-emerald-800/50';
-                if (dot) dot.className = 'w-1.5 h-1.5 rounded-full bg-emerald-500';
-            } else {
-                pill.className = 'hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-700 dark:bg-amber-950/50 dark:text-amber-400 border border-amber-200/70 dark:border-amber-800/50';
-                if (dot) dot.className = 'w-1.5 h-1.5 rounded-full bg-amber-500';
+        function saveState() {
+            if (!currentUser) return;
+            try {
+                localStorage.setItem(`does_data_${currentUser.uid}`, JSON.stringify(state));
+            } catch (e) {
+                console.error('Error guardando caché local:', e);
             }
+
+            const statusEl = document.getElementById('sync-status-text');
+            if (!useCloud || !fbDb) {
+                if (statusEl) statusEl.textContent = 'Guardado local';
+                return;
+            }
+
+            if (statusEl) statusEl.textContent = 'Guardando...';
+            clearTimeout(saveTimer);
+            saveTimer = setTimeout(async () => {
+                try {
+                    await fbDb.collection('users').doc(currentUser.uid).set({
+                        profile: {
+                            name: currentUser.name,
+                            email: currentUser.email,
+                            businessName: state.settings.businessName || 'DOES'
+                        },
+                        data: state,
+                        updatedAt: new Date().toISOString()
+                    }, { merge: true });
+                    if (statusEl) statusEl.textContent = 'Nube sincronizada';
+                } catch (e) {
+                    console.error('Error sincronizando con Firebase:', e);
+                    if (statusEl) statusEl.textContent = 'Error al sincronizar';
+                }
+            }, 350);
         }
 
         function updateUserUI() {
             if (!currentUser) return;
-            const initials = (currentUser.name || 'U').split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase();
             const biz = state.settings.businessName || 'DOES';
+            const initial = (currentUser.name || 'U').charAt(0).toUpperCase();
 
-            document.getElementById('sidebar-business-name').textContent = biz;
-            document.getElementById('user-avatar').textContent = initials;
-            document.getElementById('user-name-label').textContent = currentUser.name;
-            document.getElementById('user-email-label').textContent = currentUser.email;
+            const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+            setText('sidebar-business-name', biz);
+            setText('user-avatar', initial);
+            setText('user-name-label', currentUser.name);
+            setText('user-email-label', currentUser.email);
+            setText('mobile-user-avatar', initial);
+            setText('mobile-user-name', currentUser.name);
+            setText('mobile-user-email', currentUser.email);
 
-            document.getElementById('mobile-user-avatar').textContent = initials;
-            document.getElementById('mobile-user-name').textContent = currentUser.name;
-            document.getElementById('mobile-user-email').textContent = currentUser.email;
-
-            const sideAdmin = document.getElementById('sidebar-admin-wrap');
-            const mobAdmin = document.getElementById('mobile-admin-btn');
+            const adminWrap = document.getElementById('sidebar-admin-wrap');
+            const mobileAdminBtn = document.getElementById('mobile-admin-btn');
             if (currentUser.isAdmin) {
-                sideAdmin.classList.remove('hidden');
-                mobAdmin.classList.remove('hidden');
-                mobAdmin.classList.add('flex');
+                adminWrap?.classList.remove('hidden');
+                mobileAdminBtn?.classList.remove('hidden');
+                mobileAdminBtn?.classList.add('flex');
             } else {
-                sideAdmin.classList.add('hidden');
-                mobAdmin.classList.add('hidden');
-                mobAdmin.classList.remove('flex');
+                adminWrap?.classList.add('hidden');
+                mobileAdminBtn?.classList.add('hidden');
+                mobileAdminBtn?.classList.remove('flex');
             }
         }
 
         // ===================================================================
-        // 6. NAVEGACIÓN PRINCIPAL
+        // 6. NAVEGACIÓN Y MENÚ MÓVIL
         // ===================================================================
         const PAGE_META = {
-            dashboard: ['Panel Principal', 'Resumen en tiempo real de tu negocio'],
-            pos: ['Punto de Venta', 'Registra ventas rápidas y genera tickets'],
-            inventory: ['Inventario', 'Controla tus productos, precios y stock'],
-            finance: ['Finanzas', 'Registra ingresos, gastos y controla tu caja'],
-            customers: ['Clientes y Fiados', 'Administra tus clientes y cuentas por cobrar'],
-            suppliers: ['Proveedores', 'Directorio de proveedores y contactos'],
-            reports: ['Reportes', 'Analítica de ventas y exportación de datos'],
-            settings: ['Configuración', 'Personaliza tu negocio y respalda tus datos'],
-            admin: ['Panel Administrador', 'Base de datos global de clientes registrados en DOES']
+            dashboard: { title: 'Panel Principal', subtitle: 'Resumen en tiempo real de tu negocio' },
+            pos: { title: 'Punto de Venta', subtitle: 'Registra ventas y genera tickets al instante' },
+            inventory: { title: 'Inventario', subtitle: 'Control de productos, precios y existencias' },
+            finance: { title: 'Finanzas', subtitle: 'Ingresos, gastos y balance de caja' },
+            customers: { title: 'Clientes y Fiados', subtitle: 'Gestiona tus clientes y cuentas por cobrar' },
+            suppliers: { title: 'Proveedores', subtitle: 'Directorio de proveedores y pedidos' },
+            reports: { title: 'Reportes', subtitle: 'Métricas de rendimiento y exportación CSV' },
+            settings: { title: 'Configuración', subtitle: 'Datos del negocio, moneda y respaldos' },
+            admin: { title: 'Panel Administrador', subtitle: 'Base de datos global de clientes DOES' }
         };
+
+        function openMoreMenu() {
+            document.getElementById('more-menu-overlay').classList.remove('hidden');
+            if (typeof lucide !== 'undefined') lucide.createIcons();
+        }
+
+        function closeMoreMenu() {
+            document.getElementById('more-menu-overlay').classList.add('hidden');
+        }
 
         function navigate(page) {
             currentPage = page;
-            destroyCharts();
+            const meta = PAGE_META[page] || PAGE_META.dashboard;
+            document.getElementById('page-title').textContent = meta.title;
+            document.getElementById('page-subtitle').textContent = meta.subtitle;
 
-            const [title, subtitle] = PAGE_META[page] || ['DOES', ''];
-            document.getElementById('page-title').textContent = title;
-            document.getElementById('page-subtitle').textContent = subtitle;
-
-            // Actualizar estilos de botones activos (Desktop)
             document.querySelectorAll('.nav-item').forEach(btn => {
                 const active = btn.dataset.nav === page;
-                if (active) {
-                    btn.className = 'nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-bold bg-indigo-600 text-white shadow-md shadow-indigo-500/25 transition-all';
-                } else {
-                    btn.className = 'nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-slate-900 dark:hover:text-white transition-all';
-                }
+                btn.className = active
+                    ? 'nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-bold bg-indigo-600 text-white shadow-md shadow-indigo-500/20 transition-all'
+                    : 'nav-item w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all';
             });
 
-            // Actualizar estilos de barra inferior móvil
             document.querySelectorAll('.mnav-item').forEach(btn => {
                 const active = btn.dataset.mnav === page;
-                if (active) {
-                    btn.className = 'mnav-item flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/50 transition-colors';
-                } else {
-                    btn.className = 'mnav-item flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-semibold text-slate-500 dark:text-slate-400 hover:text-indigo-600 transition-colors';
-                }
+                btn.className = active
+                    ? 'mnav-item flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/50 transition-colors'
+                    : 'mnav-item flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-semibold text-slate-500 dark:text-slate-400 hover:text-indigo-600 transition-colors';
             });
 
             renderCurrentPage();
-            document.getElementById('main-content').scrollTo({ top: 0, behavior: 'instant' });
         }
 
         function renderCurrentPage() {
-            destroyCharts();
+            activeCharts.forEach(c => { try { c.destroy(); } catch {} });
+            activeCharts = [];
+
             switch (currentPage) {
                 case 'dashboard': renderDashboard(); break;
                 case 'pos': renderPOS(); break;
@@ -968,21 +1232,8 @@
                 case 'admin': renderAdmin(); break;
                 default: renderDashboard();
             }
+
             if (typeof lucide !== 'undefined') lucide.createIcons();
-        }
-
-        function destroyCharts() {
-            activeCharts.forEach(c => { try { c.destroy(); } catch {} });
-            activeCharts = [];
-        }
-
-        function openMoreMenu() {
-            document.getElementById('more-menu-overlay').classList.remove('hidden');
-            if (typeof lucide !== 'undefined') lucide.createIcons();
-        }
-
-        function closeMoreMenu() {
-            document.getElementById('more-menu-overlay').classList.add('hidden');
         }
 
         // ===================================================================
@@ -992,22 +1243,19 @@
             const today = todayISO();
             const todaySales = state.sales.filter(s => (s.date || '').startsWith(today));
             const todayRevenue = todaySales.reduce((a, s) => a + Number(s.total || 0), 0);
-
             const totalSales = state.sales.reduce((a, s) => a + Number(s.total || 0), 0);
-            const totalExtraIn = state.expenses.filter(e => e.type === 'income').reduce((a, e) => a + Number(e.amount || 0), 0);
-            const totalExp = state.expenses.filter(e => e.type !== 'income').reduce((a, e) => a + Number(e.amount || 0), 0);
-            const netBalance = totalSales + totalExtraIn - totalExp;
-
+            const extraIn = state.expenses.filter(e => e.type === 'income').reduce((a, e) => a + Number(e.amount || 0), 0);
+            const totalOut = state.expenses.filter(e => e.type !== 'income').reduce((a, e) => a + Number(e.amount || 0), 0);
+            const netBalance = (totalSales + extraIn) - totalOut;
             const lowStock = state.products.filter(p => Number(p.stock) <= Number(p.minStock || 5));
             const totalDebt = state.customers.reduce((a, c) => a + Number(c.debt || 0), 0);
             const debtorsCount = state.customers.filter(c => Number(c.debt || 0) > 0).length;
-
-            const recentSales = [...state.sales].sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 5);
+            const recentSales = state.sales.slice(0, 6);
 
             document.getElementById('main-content').innerHTML = `
                 <div class="max-w-7xl mx-auto space-y-6">
-                    <!-- KPIs -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+                    <!-- Tarjetas KPI -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                         <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 shadow-sm">
                             <div class="flex items-center justify-between gap-2">
                                 <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Ventas de Hoy</span>
@@ -2401,9 +2649,15 @@
                 const email = (c.profile?.email || '').toLowerCase();
                 const biz = (c.profile?.businessName || c.data?.settings?.businessName || '').toLowerCase();
                 return !q || name.includes(q) || email.includes(q) || biz.includes(q);
+            }).sort((a, b) => {
+                const aPaid = a.subscription?.paid === true || (a.profile?.email || '').toLowerCase() === ADMIN_EMAIL.toLowerCase();
+                const bPaid = b.subscription?.paid === true || (b.profile?.email || '').toLowerCase() === ADMIN_EMAIL.toLowerCase();
+                if (aPaid !== bPaid) return aPaid ? 1 : -1;
+                return new Date(b.profile?.createdAt || 0) - new Date(a.profile?.createdAt || 0);
             });
 
-            const totalSalesCount = adminClientsCache.reduce((a, c) => a + (c.data?.sales?.length || 0), 0);
+            const activeCount = adminClientsCache.filter(c => c.subscription?.paid === true || (c.profile?.email || '').toLowerCase() === ADMIN_EMAIL.toLowerCase()).length;
+            const pendingCount = adminClientsCache.length - activeCount;
 
             document.getElementById('main-content').innerHTML = `
                 <div class="max-w-7xl mx-auto space-y-5">
@@ -2411,10 +2665,12 @@
                         <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800">
                             <p class="text-xs text-slate-500">Cuentas Registradas</p>
                             <p class="text-2xl font-extrabold text-indigo-600 dark:text-indigo-400 mt-1">${adminClientsCache.length}</p>
+                            <p class="text-[11px] text-emerald-600 font-semibold mt-0.5">${activeCount} activa(s)</p>
                         </div>
                         <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800">
-                            <p class="text-xs text-slate-500">Ventas Totales en DOES</p>
-                            <p class="text-2xl font-extrabold mt-1">${totalSalesCount}</p>
+                            <p class="text-xs text-slate-500">Pendientes de Pago (S/ 5.00)</p>
+                            <p class="text-2xl font-extrabold ${pendingCount > 0 ? 'text-amber-500' : 'text-slate-900 dark:text-white'} mt-1">${pendingCount}</p>
+                            <p class="text-[11px] text-slate-400 mt-0.5">Esperando activación</p>
                         </div>
                         <div class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
                             <div>
@@ -2437,11 +2693,21 @@
                             const d = normalizeState(c.data);
                             const biz = c.profile?.businessName || d.settings.businessName || 'Sin nombre';
                             const rev = d.sales.reduce((a, s) => a + Number(s.total || 0), 0);
+                            const isSelfAdmin = (c.profile?.email || '').toLowerCase() === ADMIN_EMAIL.toLowerCase();
+                            const isPaid = isSelfAdmin || c.subscription?.paid === true;
                             return `
-                                <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/80 dark:border-slate-800 space-y-3">
-                                    <div>
-                                        <h4 class="text-sm font-extrabold text-slate-900 dark:text-white truncate">${esc(biz)}</h4>
-                                        <p class="text-xs text-slate-500 truncate">${esc(c.profile?.name || 'Usuario')} · ${esc(c.profile?.email || '')}</p>
+                                <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border ${isPaid ? 'border-slate-200/80 dark:border-slate-800' : 'border-amber-300 dark:border-amber-700/70'} space-y-3">
+                                    <div class="flex items-start justify-between gap-2">
+                                        <div class="min-w-0">
+                                            <h4 class="text-sm font-extrabold text-slate-900 dark:text-white truncate">${esc(biz)}</h4>
+                                            <p class="text-xs text-slate-500 truncate">${esc(c.profile?.name || 'Usuario')} · ${esc(c.profile?.email || '')}</p>
+                                        </div>
+                                        ${isSelfAdmin
+                                            ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300 shrink-0">Admin</span>`
+                                            : isPaid
+                                                ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-400 shrink-0">Activo</span>`
+                                                : `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300 shrink-0">Pendiente</span>`
+                                        }
                                     </div>
                                     <div class="grid grid-cols-3 gap-2 text-center">
                                         <div class="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/70">
@@ -2461,9 +2727,21 @@
                                         <span class="text-slate-500">Facturado:</span>
                                         <span class="font-extrabold text-indigo-600 dark:text-indigo-400">${d.settings.currency} ${rev.toFixed(2)}</span>
                                     </div>
-                                    <button onclick="inspectClientDB('${c.uid}')" class="w-full py-2.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/50 hover:bg-indigo-100 text-indigo-700 dark:text-indigo-300 text-xs font-bold">
-                                        Inspeccionar Base de Datos
-                                    </button>
+                                    ${!isSelfAdmin ? `
+                                        <button onclick="toggleClientAccess('${c.uid}', ${!isPaid})" class="w-full py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 transition-all ${isPaid ? 'bg-slate-100 dark:bg-slate-800 hover:bg-rose-100 dark:hover:bg-rose-950/50 text-slate-600 dark:text-slate-300 hover:text-rose-600' : 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm'}">
+                                            <i data-lucide="${isPaid ? 'lock' : 'check-circle-2'}" class="w-3.5 h-3.5"></i>
+                                            <span>${isPaid ? 'Revocar Acceso' : 'Activar Acceso (Pagó S/ 5.00)'}</span>
+                                        </button>
+                                    ` : ''}
+                                    <div class="flex gap-2">
+                                        <button onclick="inspectClientDB('${c.uid}')" class="flex-1 py-2.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/50 hover:bg-indigo-100 text-indigo-700 dark:text-indigo-300 text-xs font-bold">
+                                            Inspeccionar BD
+                                        </button>
+                                        <button onclick="adminSendPasswordReset('${esc(c.profile?.email || '')}')" title="Enviar enlace para cambiar contraseña" class="px-3 py-2.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 hover:bg-amber-100 text-amber-700 dark:text-amber-300 text-xs font-bold flex items-center gap-1 shrink-0">
+                                            <i data-lucide="key-round" class="w-3.5 h-3.5"></i>
+                                            <span>Clave</span>
+                                        </button>
+                                    </div>
                                 </div>
                             `;
                         }).join('')}
@@ -2471,6 +2749,41 @@
                 </div>
             `;
             if (typeof lucide !== 'undefined') lucide.createIcons();
+        }
+
+        async function toggleClientAccess(targetUid, grantAccess) {
+            const client = adminClientsCache.find(x => x.uid === targetUid);
+            const label = client?.profile?.businessName || client?.profile?.email || 'este cliente';
+            confirmDialog(
+                grantAccess ? 'Activar acceso de por vida' : 'Revocar acceso',
+                grantAccess
+                    ? `¿Confirmas que recibiste el pago de S/ 5.00 y deseas activar el acceso para ${label}?`
+                    : `¿Deseas pausar el acceso de ${label}? Verá nuevamente la pantalla de pago.`,
+                async () => {
+                    try {
+                        if (!useCloud || !fbDb) {
+                            showToast('Requiere conexión a Firebase Nube', 'warning');
+                            return;
+                        }
+                        const subData = {
+                            paid: grantAccess,
+                            plan: 'lifetime',
+                            amount: 5,
+                            currency: 'PEN',
+                            activatedAt: grantAccess ? new Date().toISOString() : null
+                        };
+                        await fbDb.collection('users').doc(targetUid).set({ subscription: subData }, { merge: true });
+                        if (client) client.subscription = subData;
+                        drawAdminList('');
+                        showToast(grantAccess ? '¡Acceso activado con éxito!' : 'Acceso revocado', grantAccess ? 'success' : 'info');
+                    } catch (e) {
+                        console.error('Error actualizando suscripción:', e);
+                        showToast('No se pudo actualizar el acceso', 'error');
+                    }
+                },
+                grantAccess ? 'Sí, Activar' : 'Revocar',
+                !grantAccess
+            );
         }
 
         function inspectClientDB(targetUid) {
@@ -2519,7 +2832,7 @@
 
         function initPWAManifest() {
             try {
-                const iconSvg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='120' fill='%234f46e5'/%3E%3Ctext x='256' y='330' font-family='Arial,sans-serif' font-size='240' font-weight='bold' text-anchor='middle' fill='white'%3ED%3C/text%3E%3C/svg%3E";
+                const iconSvg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220'%3E%3Crect x='28' y='88' width='62' height='104' rx='22' fill='%23f5d756'/%3E%3Crect x='74' y='58' width='64' height='134' rx='22' fill='%23169cf4'/%3E%3Crect x='124' y='28' width='68' height='164' rx='24' fill='%231c4ec2'/%3E%3Cpolyline points='44,158 84,104 134,142 178,78' fill='none' stroke='%23ffffff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='153,78 178,78 178,103' fill='none' stroke='%23ffffff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E";
                 const manifest = {
                     name: "DOES — Gestión de Negocio",
                     short_name: "DOES",
