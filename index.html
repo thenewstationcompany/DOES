@@ -1146,8 +1146,6 @@
                             <label class="block text-xs font-semibold mb-1">Tipo de comprobante</label>
                             <select id="fin-doc-type" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-bold">
                                 <option value="Detalle de venta" selected>Detalle de venta</option>
-                                <option value="Boleta">Boleta</option>
-                                <option value="Factura">Factura</option>
                             </select>
                         </div>
                         <div>
@@ -2462,11 +2460,11 @@
                                 </div>
                                 <div>
                                     <h4 class="text-sm font-extrabold text-slate-900 dark:text-white">Nube de Ventas</h4>
-                                    <p class="text-[11px] text-slate-500 dark:text-slate-400">Guarda y sincroniza automáticamente <b>cada 1 hora</b> todas las ventas del día (${totalSalesCount} ventas y ${totalProductsCount} productos).</p>
+                                    <p class="text-[11px] text-slate-500 dark:text-slate-400">Guarda y sincroniza automáticamente <b>cada segundo</b> todos los días tu cuenta (${totalSalesCount} ventas y ${totalProductsCount} productos).</p>
                                 </div>
                             </div>
                             <span class="px-2.5 py-1 rounded-full text-[10px] font-bold shrink-0 ${useCloud ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300' : 'bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300'}">
-                                ${useCloud ? 'Auto · 1h' : 'Modo local'}
+                                ${useCloud ? 'Auto · 1s' : 'Modo local'}
                             </span>
                         </div>
                         <p class="text-[11px] text-slate-400">Última sincronización: <b class="text-slate-600 dark:text-slate-300">${esc(lastSync)}</b></p>
@@ -2523,6 +2521,8 @@
                 if (!isAuto) showToast('No hay conexión activa con la nube. Tus datos están guardados localmente.', 'warning');
                 return;
             }
+            if (isAuto && syncAllSalesToCloud._busy) return;
+            syncAllSalesToCloud._busy = true;
             try {
                 state.settings = {
                     ...(state.settings || {}),
@@ -2534,27 +2534,27 @@
                     updatedAt: new Date().toISOString()
                 }, { merge: true });
                 saveState();
-                if (isAuto) {
-                    showToast('Nube: ventas del día guardadas automáticamente', 'info');
-                } else {
+                if (!isAuto) {
                     showToast('¡Todas tus ventas se guardaron en la nube!', 'success');
+                    if (currentPage === 'settings') renderSettings();
                 }
-                if (currentPage === 'settings') renderSettings();
             } catch (err) {
                 console.error('Error sincronizando con la nube:', err);
                 if (!isAuto) showToast('No se pudo sincronizar con la nube', 'error');
+            } finally {
+                syncAllSalesToCloud._busy = false;
             }
         }
 
         let _autoCloudSyncTimer = null;
         function startAutoCloudSync() {
             if (_autoCloudSyncTimer) clearInterval(_autoCloudSyncTimer);
-            const ONE_HOUR_MS = 60 * 60 * 1000;
+            const ONE_SECOND_MS = 1000;
             _autoCloudSyncTimer = setInterval(() => {
                 if (useCloud && fbDb && currentUser?.uid) {
                     syncAllSalesToCloud(true);
                 }
-            }, ONE_HOUR_MS);
+            }, ONE_SECOND_MS);
         }
 
         function saveSettings(e) {
@@ -2777,6 +2777,29 @@
                     </div>
                 </div>
             `, 'max-w-md');
+        }
+
+        async function adminSendPasswordReset(email) {
+            if (!email) return showToast('Correo no válido', 'warning');
+            if (!fbAuth || !useCloud) {
+                showToast('Restablecimiento de clave disponible solo con Firebase activo.', 'warning');
+                return;
+            }
+            try {
+                await fbAuth.sendPasswordResetEmail(email);
+                showToast(`Enlace de restablecimiento enviado a ${email}`, 'success');
+            } catch (err) {
+                showToast('No se pudo enviar el enlace: ' + (err?.message || ''), 'error');
+            }
+        }
+
+        function sendPlanWhatsApp(planName, price) {
+            const msg = encodeURIComponent(
+                `Hola, quiero adquirir el ${planName} (${price}) en DOES.\n` +
+                `Correo: ${currentUser?.email || '-'}\n` +
+                `Negocio: ${state?.settings?.businessName || '-'}`
+            );
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, '_blank');
         }
 
         function installPWA() {
